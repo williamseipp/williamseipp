@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi, I'm William. 👋
 
 <!--
 **williamseipp/williamseipp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+I'm a software engineer with experience building fun things!
+
+Feel free to reach out!
+* LinkedIn
+* Resume
