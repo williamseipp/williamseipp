@@ -15,8 +15,19 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-I'm a software engineer with experience building fun things!
+I'm a software engineer with experience building tools! I'm curious and look to understand how complex systems work, but ultimately I get a kick out of making hard things easy for myself and others.
 
-Feel free to reach out!
-* LinkedIn
-* Resume
+
+
+## 🚀 Lattice
+
+I created [Lattice](https://latticeplatform.io/) which is an open-source, self-hosted data pipeline for real-time change data capture. Lattice deploys into an existing AWS environment for ready-to-use moving of data.
+
+## How to reach me
+
+* [LinkedIn](www.linkedin.com/in/william-seipp-8250b196)
+* [Email](william.seipp@gmail.com)
+
+## ⚡ Fun fact
+
+I love learning about anything related to science; documentaries are my jam!
