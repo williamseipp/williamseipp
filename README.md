@@ -15,7 +15,7 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-I'm a software engineer with experience building tools! I'm curious and look to understand how complex systems work, but ultimately I get a kick out of making hard things easy for myself and others.
+I'm a backend software engineer with a background in IT systems. I'm driven by a curiosity for how complex architectures work and a passion for building tools that make hard things easy.
 
 
 
