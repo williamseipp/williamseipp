@@ -21,7 +21,7 @@ I'm a backend software engineer with a background in IT systems. I'm driven by a
 
 ## 🚀 Lattice
 
-I created [Lattice](https://latticeplatform.io/) which is an open-source, self-hosted data pipeline for real-time change data capture. Lattice deploys into an existing AWS environment for ready-to-use moving of data.
+I created [Lattice](https://latticeplatform.io/) which is an open-source, self-hosted data pipeline for real-time change data capture. Lattice deploys into an existing AWS environment, delivering out-of-the-box data replication and a direct path to real-time analytics.
 
 ## How to reach me
 
